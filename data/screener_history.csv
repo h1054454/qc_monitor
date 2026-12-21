@@ -774,3 +774,28 @@ date,ticker,name,index,price,trailing_pe,pe_amber,pe_red,pe_score,high_52w,drawd
 2026-12-15,CME,CME Group,S&P500,315.01,25.82,20.0,17.0,fair,322.32,-2.3,fair,—,165.0,4.24
 2026-12-15,ADP,ADP,S&P500,308.4,27.34,25.0,20.0,watch,319.96,-3.6,fair,—,244.0,23.96
 2026-12-15,BR,Broadridge Financial,S&P500,,21.47,27.0,22.0,red_buy,,,fair,—,221.0,8.37
+2026-12-21,EBS.VI,Erste Group Bank,ATX,103.6,10.93,4.5,3.5,fair,126.4,-18.0,interesting,—,72.0,1.61
+2026-12-21,VIG.VI,Vienna Insurance Group,ATX,84.2,7.81,9.0,7.5,amber_buy,84.3,-0.1,fair,—,205.0,1.51
+2026-12-21,OMV.VI,OMV AG,ATX,68.15,10.67,6.5,5.0,fair,76.15,-10.5,interesting,—,470.0,1.37
+2026-12-21,RBI.VI,Raiffeisen Bank Int'l,ATX,59.65,9.99,4.0,3.0,fair,66.5,-10.3,interesting,—,273.0,0.96
+2026-12-21,ANDR.VI,Andritz AG,ATX,85.1,17.44,11.5,9.5,fair,86.1,-1.2,fair,—,322.0,3.23
+2026-12-21,EVN.VI,EVN AG,ATX,27.6,10.62,10.5,8.5,watch,31.6,-12.7,interesting,★ WATCH,342.0,0.72
+2026-12-21,ALV.DE,Allianz SE,DAX,465.6,15.26,8.0,6.5,fair,477.2,-2.4,fair,—,377.0,2.87
+2026-12-21,MUV2.DE,Munich Re,DAX,577.8,10.84,10.0,8.5,watch,594.6,-2.8,fair,—,422.0,2.18
+2026-12-21,HNR1.DE,Hannover Rück,DAX,292.0,12.68,11.0,9.0,watch,306.4,-4.7,fair,—,436.0,2.58
+2026-12-21,DB1.DE,Deutsche Börse,DAX,313.0,25.85,17.0,14.0,fair,330.4,-5.3,watch,—,137.0,5.12
+2026-12-21,DHL.DE,DHL Group,DAX,57.32,17.27,10.0,8.0,fair,61.0,-6.0,watch,—,339.0,2.72
+2026-12-21,RWE.DE,RWE AG,DAX,59.44,62.57,6.5,5.0,fair,60.96,-2.5,fair,—,204.0,1.11
+2026-12-21,CINF,Cincinnati Financial,S&P500,176.57,10.36,8.5,7.0,watch,193.12,-8.6,watch,—,215.0,1.67
+2026-12-21,TRV,Travelers,S&P500,380.27,10.06,8.0,6.5,fair,407.99,-6.8,watch,—,132.0,2.69
+2026-12-21,CB,Chubb,S&P500,354.56,12.43,10.0,8.0,watch,380.22,-6.7,watch,—,116.0,1.85
+2026-12-21,PGR,Progressive,S&P500,226.08,11.38,9.0,7.5,fair,239.14,-5.5,watch,—,616.0,3.8
+2026-12-21,ACGL,Arch Capital Group,S&P500,100.19,8.15,6.5,5.5,fair,110.89,-9.6,watch,—,,1.47
+2026-12-21,USB,U.S. Bancorp,S&P500,52.4,10.08,10.0,8.0,watch,64.81,-19.1,interesting,★ WATCH,417.0,1.37
+2026-12-21,MTB,M&T Bank,S&P500,188.84,9.82,10.0,8.0,amber_buy,250.34,-24.6,compelling,★★ BUY,383.0,1.08
+2026-12-21,WFC,Wells Fargo,S&P500,78.4,11.0,9.5,8.0,watch,94.27,-16.8,interesting,★ WATCH,260.0,1.48
+2026-12-21,AFL,Aflac Inc.,S&P500,113.63,16.54,9.0,7.5,fair,128.29,-11.4,interesting,—,226.0,1.92
+2026-12-21,WRB,W.R. Berkley,S&P500,72.42,15.31,12.0,10.0,fair,78.15,-7.3,watch,—,56.0,2.93
+2026-12-21,CME,CME Group,S&P500,312.28,25.6,20.0,17.0,fair,322.32,-3.1,fair,—,170.0,4.2
+2026-12-21,ADP,ADP,S&P500,311.02,27.16,25.0,20.0,watch,319.96,-2.8,fair,—,248.0,24.16
+2026-12-21,BR,Broadridge Financial,S&P500,191.51,21.16,27.0,22.0,red_buy,222.98,-14.1,interesting,★★★ STRONG BUY,228.0,8.27
