@@ -165,3 +165,4 @@ date,vix,vix_level,kre_price,kre_14d_pct,kre_level,qqq_price,qqq_52w_pct,qqq_lev
 2026-12-23,,,60.7,-11.2,amber,677.99,-10.6,amber,141.44,-40.78,red,89.11,green,green,5.01,amber,86.93,green,59.6,amber,0,green,amber,False
 2026-12-24,15.61,green,61.01,-8.26,green,677.26,-10.69,amber,140.81,-41.05,red,87.87,green,green,5.03,amber,85.05,green,,green,0,green,amber,False
 2026-12-25,14.82,green,61.54,-7.12,green,680.84,-10.22,amber,141.83,-40.62,red,90.8,green,green,5.03,amber,82.73,green,,green,0,green,amber,False
+2026-12-28,16.14,green,61.47,-5.74,green,676.47,-10.8,amber,139.94,-41.41,red,87.55,green,green,5.03,amber,89.7,green,,green,0,green,amber,False
